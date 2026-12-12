@@ -1,109 +1,75 @@
 <!doctype html>
-<html lang="en">
-  <head>
-    <meta charset="utf-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1">
-    <title>Awekh — Designer, developer, and podcaster</title>
-    <meta name="description" content="The small creative homepage of Awekh, a designer, developer, and occasional podcaster in Bandung, Indonesia.">
-    <meta name="theme-color" content="#f4f2ed">
-
-    <!-- Replace these public URLs before publishing your own copy. -->
-    <link rel="canonical" href="https://awekhstudio.github.io/calmlinks/">
-    <meta property="og:title" content="Awekh — Designer, developer, and podcaster">
-    <meta property="og:description" content="Projects, notes, podcast episodes, and places to find Awekh online.">
-    <meta property="og:type" content="website">
-    <meta property="og:url" content="https://awekhstudio.github.io/calmlinks/">
-    <meta property="og:image" content="https://awekhstudio.github.io/calmlinks/preview/calmlinks-cover.jpg">
-    <meta name="twitter:card" content="summary_large_image">
-
-    <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
-    <link rel="stylesheet" href="assets/css/reset.css">
-    <link rel="stylesheet" href="assets/css/style.css">
-    <script src="assets/js/main.js" defer></script>
-  </head>
-  <body>
-    <a class="skip-link" href="#main-content">Skip to content</a>
-
-    <header class="site-header">
-      <a class="brand" href="index.html" aria-label="CalmLinks home">
-        <span class="brand-mark" aria-hidden="true">C</span>
-        <span>CalmLinks</span>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#090909">
+  <title>أيمن مخلوفي | روابط التواصل</title>
+  <meta name="description" content="كل روابط التواصل الاجتماعي الخاصة بأيمن مخلوفي في مكان واحد.">
+  <meta property="og:title" content="أيمن مخلوفي | تواصل معي">
+  <meta property="og:description" content="تابعني وتواصل معي عبر منصاتي الاجتماعية.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/icons/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
+  <style>
+    :root{color-scheme:dark;--gold:#d8b56a;--gold2:#f3d99b;--bg:#090909;--muted:#a7a096}
+    *{box-sizing:border-box}
+    html{scroll-behavior:smooth}
+    body{margin:0;min-height:100vh;font-family:'Cairo',system-ui,sans-serif;color:#f7f3e9;background:radial-gradient(ellipse at 50% 0%,rgba(216,181,106,.14),transparent 42%),linear-gradient(145deg,#080808,#11100d 58%,#080808);display:flex;align-items:center;justify-content:center;padding:28px 18px}
+    body:before{content:"";position:fixed;inset:0;pointer-events:none;opacity:.16;background-image:radial-gradient(rgba(255,255,255,.22) .6px,transparent .6px);background-size:7px 7px;mask-image:linear-gradient(to bottom,black,transparent 80%)}
+    .wrap{position:relative;width:min(100%,490px);padding:38px 28px 25px;border:1px solid rgba(216,181,106,.25);border-radius:30px;background:linear-gradient(155deg,rgba(26,24,20,.96),rgba(12,12,11,.97));box-shadow:0 28px 90px rgba(0,0,0,.55),inset 0 1px rgba(255,255,255,.05);text-align:center;overflow:hidden}
+    .wrap:before{content:"";position:absolute;top:0;right:12%;left:12%;height:1px;background:linear-gradient(90deg,transparent,var(--gold2),transparent)}
+    .monogram{width:88px;height:88px;margin:0 auto 18px;border:1px solid rgba(216,181,106,.7);border-radius:50%;display:grid;place-items:center;background:radial-gradient(circle at 35% 25%,#393020,#17140e 65%);color:var(--gold2);font-family:Georgia,serif;font-size:35px;letter-spacing:-4px;box-shadow:0 0 35px rgba(216,181,106,.13),inset 0 0 20px rgba(216,181,106,.1)}
+    .eyebrow{margin:0 0 7px;color:var(--gold);font-size:11px;font-weight:800;letter-spacing:3px}
+    h1{margin:0;font-size:clamp(27px,7vw,36px);font-weight:800;letter-spacing:-1px}
+    .subtitle{margin:8px 0 23px;color:#b8b1a4;font-size:14px}
+    .rule{height:1px;margin:0 auto 23px;width:72%;background:linear-gradient(90deg,transparent,rgba(216,181,106,.45),transparent)}
+    .links{display:grid;gap:11px;text-align:right}
+    .link{display:flex;align-items:center;gap:13px;min-height:67px;padding:11px 14px;border:1px solid rgba(255,255,255,.09);border-radius:16px;background:linear-gradient(110deg,rgba(255,255,255,.045),rgba(255,255,255,.018));color:inherit;text-decoration:none;transition:transform .2s,border-color .2s,background .2s}
+    .link:hover,.link:focus-visible{transform:translateY(-2px);border-color:rgba(216,181,106,.65);background:rgba(216,181,106,.08);outline:none}
+    .symbol{flex:0 0 42px;width:42px;height:42px;display:grid;place-items:center;border-radius:13px;color:var(--gold2);background:rgba(216,181,106,.11);border:1px solid rgba(216,181,106,.2);font-size:18px;font-weight:800}
+    .details{flex:1;min-width:0}.details strong{display:block;font-size:15px;font-weight:700}.details small{display:block;color:#9d978c;font-size:11px;margin-top:1px}
+    .arrow{color:var(--gold);font-size:20px;direction:ltr}
+    .share{margin-top:18px;width:100%;padding:12px 18px;border:1px solid rgba(216,181,106,.55);border-radius:14px;background:linear-gradient(110deg,#d7b36b,#f0d99f);color:#17130b;font-family:inherit;font-size:14px;font-weight:800;cursor:pointer;transition:filter .2s,transform .2s}
+    .share:hover{filter:brightness(1.08);transform:translateY(-1px)}
+    .footer{margin-top:22px;color:#777166;font-size:11px}.footer span{color:var(--gold)}
+    @media(max-width:380px){.wrap{padding:30px 17px 22px;border-radius:24px}.link{padding:10px}.details small{font-size:10px}}
+    @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto;transition:none!important}}
+  </style>
+</head>
+<body>
+  <main class="wrap">
+    <div class="monogram" aria-hidden="true">AM</div>
+    <p class="eyebrow">MY SOCIAL SPACE</p>
+    <h1>أيمن مخلوفي</h1>
+    <p class="subtitle">أهلاً بك — تواصل معي عبر منصاتي</p>
+    <div class="rule"></div>
+    <nav class="links" aria-label="روابط التواصل الاجتماعي">
+      <a class="link" href="https://www.instagram.com/aymenmekhloufi0?bqrl=bms0ZWV3a29id2Fz" target="_blank" rel="noopener noreferrer">
+        <span class="symbol" aria-hidden="true">◎</span><span class="details"><strong>Instagram</strong><small>تابعني على إنستغرام</small></span><span class="arrow" aria-hidden="true">↗</span>
       </a>
-    </header>
-
-    <main id="main-content">
-      <section class="identity" aria-labelledby="profile-name">
-        <img class="avatar" src="assets/images/avatar.svg" width="112" height="112" alt="Portrait placeholder for Awekh">
-        <p class="eyebrow">Bandung, Indonesia</p>
-        <h1 id="profile-name">Awekh</h1>
-        <p class="role">Designer, developer, and occasional podcaster.</p>
-        <p class="bio">I make calm digital things for people who value clarity, thoughtful details, and a little room to breathe.</p>
-      </section>
-
-      <section class="featured-section" aria-labelledby="featured-heading">
-        <header class="section-heading">
-          <p class="eyebrow">Featured</p>
-          <h2 id="featured-heading">Latest from the studio</h2>
-        </header>
-
-        <article class="featured-card">
-          <figure class="featured-visual">
-            <img src="assets/images/featured.svg" width="720" height="450" alt="Abstract cover placeholder for the Quietly Made podcast">
-          </figure>
-          <div class="featured-content">
-            <p class="content-type">Latest podcast · 24 min</p>
-            <h3>Making useful things without making more noise</h3>
-            <p>A short conversation about choosing restraint, shipping small, and building an independent creative practice.</p>
-            <a class="button" href="https://example.com/podcast">Listen to the episode <span aria-hidden="true">↗</span></a>
-          </div>
-        </article>
-      </section>
-
-      <section class="links-section" aria-labelledby="links-heading">
-        <header class="section-heading">
-          <p class="eyebrow">Elsewhere</p>
-          <h2 id="links-heading">Links worth following</h2>
-        </header>
-
-        <nav aria-label="Awekh's links">
-          <ul class="link-list">
-            <li><a class="link-item" href="https://github.com/username"><span><strong>GitHub</strong><small>Open-source templates and small experiments</small></span><span class="status">Open source</span></a></li>
-            <li><a class="link-item" href="https://example.com/portfolio"><span><strong>Portfolio</strong><small>Selected design and development work</small></span><span class="status">Updated</span></a></li>
-            <li><a class="link-item" href="https://example.com/blog"><span><strong>Blog</strong><small>Notes on design, work, and the quiet web</small></span><span class="status">Personal</span></a></li>
-            <li><a class="link-item" href="https://example.com/podcast"><span><strong>Podcast</strong><small>Conversations with thoughtful digital makers</small></span><span class="status">New</span></a></li>
-            <li><a class="link-item" href="https://example.com/newsletter"><span><strong>Newsletter</strong><small>A useful letter, delivered once a month</small></span><span class="status">Monthly</span></a></li>
-            <li><a class="link-item" href="https://instagram.com/username"><span><strong>Instagram</strong><small>Work in progress and life between projects</small></span></a></li>
-            <li><a class="link-item" href="https://linkedin.com/in/username"><span><strong>LinkedIn</strong><small>Professional notes and collaborations</small></span></a></li>
-            <li><a class="link-item" href="mailto:hello@example.com"><span><strong>Email</strong><small>For projects, questions, and good conversations</small></span><span class="status">Say hello</span></a></li>
-          </ul>
-        </nav>
-      </section>
-
-      <section class="now-section" aria-labelledby="now-heading">
-        <header class="section-heading">
-          <p class="eyebrow">A small update</p>
-          <h2 id="now-heading">Now</h2>
-        </header>
-        <dl class="now-list">
-          <div><dt>Currently building</dt><dd>CalmLinks</dd></div>
-          <div><dt>Reading</dt><dd>The Design of Everyday Things</dd></div>
-          <div><dt>Listening</dt><dd>Accidental Tech Podcast</dd></div>
-        </dl>
-        <p class="now-note">Updated July 2026 from Bandung.</p>
-      </section>
-    </main>
-
-    <footer class="site-footer">
-      <nav aria-label="Footer links">
-        <ul>
-          <li><a href="rss.xml">RSS</a></li>
-          <li><button class="text-button" type="button" data-copy-email="hello@example.com" aria-label="Copy email address">Email</button></li>
-          <li><a href="https://github.com/awekhstudio/calmlinks">GitHub</a></li>
-        </ul>
-      </nav>
-      <p>Made by <a href="https://github.com/awekhstudio">awekhstudio</a></p>
-      <p>v1.0.0 · <a href="LICENSE">MIT License</a> · <span data-current-year>2026</span></p>
-      <p class="copy-status" aria-live="polite"></p>
-    </footer>
-  </body>
+      <a class="link" href="https://www.facebook.com/Aaymen.mekhloufi" target="_blank" rel="noopener noreferrer">
+        <span class="symbol" aria-hidden="true">f</span><span class="details"><strong>Facebook</strong><small>صفحتي على فيسبوك</small></span><span class="arrow" aria-hidden="true">↗</span>
+      </a>
+      <a class="link" href="https://www.snapchat.com/add/aymenmekhloufi?share_id=Mt9n6WdMG8g&amp;locale=ar-DZ" target="_blank" rel="noopener noreferrer">
+        <span class="symbol" aria-hidden="true">👻</span><span class="details"><strong>Snapchat</strong><small>أضفني على سناب شات</small></span><span class="arrow" aria-hidden="true">↗</span>
+      </a>
+      <a class="link" href="https://t.me/aymenmekhloufi" target="_blank" rel="noopener noreferrer">
+        <span class="symbol" aria-hidden="true">➤</span><span class="details"><strong>Telegram</strong><small>@aymenmekhloufi</small></span><span class="arrow" aria-hidden="true">↗</span>
+      </a>
+    </nav>
+    <button class="share" id="shareButton" type="button">مشاركة موقعي ↗</button>
+    <div class="footer">صُنع بعناية <span>✦</span> © <span id="year">2026</span> أيمن مخلوفي</div>
+  </main>
+  <script>
+    document.getElementById('year').textContent=new Date().getFullYear();
+    document.getElementById('shareButton').addEventListener('click',async function(){
+      const data={title:document.title,text:'روابط التواصل الخاصة بأيمن مخلوفي',url:location.href};
+      try{if(navigator.share){await navigator.share(data)}else if(navigator.clipboard){await navigator.clipboard.writeText(location.href);this.textContent='تم نسخ رابط الموقع ✓'}else{this.textContent='انسخ رابط الصفحة من شريط العنوان'}}
+      catch(e){if(e.name!=='AbortError')this.textContent='انسخ رابط الصفحة من شريط العنوان'}
+    });
+  </script>
+</body>
 </html>
